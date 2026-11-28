@@ -1,0 +1,44 @@
+
+  VITE v5.4.21  ready in 235 ms
+
+  ➜  Local:   http://localhost:3000/
+  ➜  Network: http://10.90.0.41:3000/
+11:57:27 AM [vite] hmr update /src/components/ui.tsx
+11:57:32 AM [vite] hmr update /src/components/ProductCard.tsx
+11:57:36 AM [vite] hmr update /src/pages/Cart.tsx
+11:57:41 AM [vite] hmr update /src/pages/Seller.tsx
+11:58:02 AM [vite] hmr update /src/pages/ProductDetail.tsx
+11:58:06 AM [vite] hmr update /src/pages/Home.tsx, /src/pages/Heatmap.tsx, /src/pages/Requests.tsx, /src/pages/ProductDetail.tsx, /src/pages/Seller.tsx
+11:58:10 AM [vite] hmr update /src/styles.css
+11:58:14 AM [vite] page reload index.html
+11:59:44 AM [vite] hmr update /src/pages/ProductDetail.tsx
+12:19:22 PM [vite] page reload index.html
+12:19:25 PM [vite] page reload src/main.tsx
+12:19:29 PM [vite] hmr update /src/components/ProductCard.tsx
+12:19:33 PM [vite] hmr update /src/pages/ProductDetail.tsx
+12:19:37 PM [vite] hmr update /src/pages/Cart.tsx
+12:19:41 PM [vite] hmr update /src/pages/Orders.tsx
+12:19:45 PM [vite] hmr update /src/pages/Seller.tsx
+12:19:59 PM [vite] hmr update /src/pages/Home.tsx
+12:21:37 PM [vite] hmr update /src/theme.css
+12:23:41 PM [vite] hmr update /src/theme.css
+12:25:32 PM [vite] hmr update /src/pages/Scan.tsx
+12:25:57 PM [vite] hmr update /src/pages/Scan.tsx
+12:26:02 PM [vite] hmr update /src/theme.css
+12:28:15 PM [vite] hmr update /src/theme.css
+12:28:46 PM [vite] hmr update /src/pages/Account.tsx
+12:28:50 PM [vite] hmr update /src/theme.css
+12:29:13 PM [vite] hmr update /src/theme.css
+12:57:08 PM [vite] hmr update /src/lib/store.tsx
+12:57:23 PM [vite] hmr invalidate /src/lib/store.tsx Could not Fast Refresh ("useStore" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+12:57:23 PM [vite] page reload src/lib/store.tsx
+12:58:09 PM [vite] hmr update /src/lib/store.tsx
+12:58:12 PM [vite] hmr invalidate /src/lib/store.tsx Could not Fast Refresh ("useStore" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+12:58:12 PM [vite] page reload src/lib/store.tsx
+12:58:56 PM [vite] hmr update /src/pages/Login.tsx
+12:59:02 PM [vite] hmr update /src/App.tsx
+12:59:34 PM [vite] hmr update /src/pages/Account.tsx
+12:59:39 PM [vite] hmr update /src/pages/Seller.tsx
+12:59:43 PM [vite] hmr update /src/pages/Scan.tsx
+1:00:22 PM [vite] hmr update /src/theme.css
+1:00:41 PM [vite] hmr update /src/pages/Cart.tsx

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="PANGANKU">
+  <rect width="64" height="64" rx="16" fill="#14432c" />
+  <path
+    d="M46 18c-13 0-21 6-21 15 0 3 .8 5.4 2.2 7.4C20 34 16 26 16 26c-1.4 3.6-2 7-2 10.4C14 46 20.6 52 31 52c10.6 0 15-7.4 15-18.6V18Z"
+    fill="#dff0d6"
+  />
+  <path d="M24 44c3.6-6.6 7.4-11 13-14" stroke="#14432c" stroke-width="2.6" stroke-linecap="round" fill="none" />
+</svg>
